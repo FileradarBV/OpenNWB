@@ -126,8 +126,17 @@ way["area"!="yes"]["highway"="steps"],
 way["area"!="yes"]["highway"="corridor"],
 way["area"!="yes"]["highway"="path"],
 way["area"!="yes"]["highway"="via_ferrata"],
-way["area"!="yes"]["highway"="cycleway"] {
+way["area"!="yes"]["highway"="cycleway"],
+way["area"!="yes"]["highway"="construction"] {
 	opennwb-info: "";
+}
+way["area"!="yes"]["highway"="construction"]["construction"="motorway"],
+way["area"!="yes"]["highway"="construction"]["construction"="motorway_link"] {
+	opennwb-motorway-forward: true;
+	opennwb-motorway-backward: true;
+}
+way["area"!="yes"]["highway"="construction"]["construction"="living_street"] {
+	opennwb-livingstreet: true;
 }
 way[is_prop_set("opennwb-info")] {
 	major-z-index: 20;
