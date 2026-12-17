@@ -255,7 +255,17 @@ way[is_prop_set("opennwb-info")]["zone:traffic"="DE:urban"] {
 	opennwb-operator-country: "🇩🇪";
 }
 way[is_prop_set("opennwb-info")]["zone:traffic"="FR:rural"],
-way[is_prop_set("opennwb-info")]["zone:traffic"="FR:urban"] {
+way[is_prop_set("opennwb-info")]["zone:traffic"="FR:urban"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="BL:rural"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="BL:urban"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="MF:rural"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="MF:urban"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="WF:rural"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="WF:urban"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="PF:rural"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="PF:urban"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="NC:rural"],
+way[is_prop_set("opennwb-info")]["zone:traffic"="NC:urban"] {
 	opennwb-operator-country: "🇫🇷";
 }
 way[is_prop_set("opennwb-info")]["operator:addr:country"] {
@@ -32436,6 +32446,246 @@ way[is_prop_set("opennwb-info")]["zone:traffic"="FR:urban"] {
 	opennwb-urban-right: true;
 	opennwb-urban-left: true;
 }
+way[is_prop_set("opennwb-info")]["zone:traffic"="BL:rural"] {
+	opennwb-maxspeed-forward-motorway: "50";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "50";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "50";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "50";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-maxspeed-backward-motorway: "50";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "50";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "50";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "50";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-right: false;
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="BL:urban"] {
+	opennwb-maxspeed-forward-motorway: "50";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "50";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "50";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "50";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-maxspeed-backward-motorway: "50";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "50";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "50";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "50";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-right: true;
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="MF:rural"] {
+	opennwb-maxspeed-forward-motorway: "130";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "80";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "80";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "80";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-maxspeed-backward-motorway: "130";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "80";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "80";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "80";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-right: false;
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="MF:urban"] {
+	opennwb-maxspeed-forward-motorway: "130";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "80";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "80";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "80";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-maxspeed-backward-motorway: "130";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "80";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "80";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "80";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-right: true;
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="WF:rural"] {
+	opennwb-maxspeed-forward-motorway: "70";
+	opennwb-maxspeed-forward-urbanmotorway: "70";
+	opennwb-maxspeed-forward-motorroad: "70";
+	opennwb-maxspeed-forward-urbanmotorroad: "70";
+	opennwb-maxspeed-forward-default: "70";
+	opennwb-maxspeed-forward-urban: "70";
+	opennwb-maxspeed-forward-cyclestreet: "70";
+	opennwb-maxspeed-forward-urbancyclestreet: "70";
+	opennwb-maxspeed-forward-livingstreet: "70";
+	opennwb-maxspeed-forward-urbanlivingstreet: "70";
+	opennwb-maxspeed-backward-motorway: "70";
+	opennwb-maxspeed-backward-urbanmotorway: "70";
+	opennwb-maxspeed-backward-motorroad: "70";
+	opennwb-maxspeed-backward-urbanmotorroad: "70";
+	opennwb-maxspeed-backward-default: "70";
+	opennwb-maxspeed-backward-urban: "70";
+	opennwb-maxspeed-backward-cyclestreet: "70";
+	opennwb-maxspeed-backward-urbancyclestreet: "70";
+	opennwb-maxspeed-backward-livingstreet: "70";
+	opennwb-maxspeed-backward-urbanlivingstreet: "70";
+	opennwb-urban-right: false;
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="WF:urban"] {
+	opennwb-maxspeed-forward-motorway: "70";
+	opennwb-maxspeed-forward-urbanmotorway: "70";
+	opennwb-maxspeed-forward-motorroad: "70";
+	opennwb-maxspeed-forward-urbanmotorroad: "70";
+	opennwb-maxspeed-forward-default: "70";
+	opennwb-maxspeed-forward-urban: "70";
+	opennwb-maxspeed-forward-cyclestreet: "70";
+	opennwb-maxspeed-forward-urbancyclestreet: "70";
+	opennwb-maxspeed-forward-livingstreet: "70";
+	opennwb-maxspeed-forward-urbanlivingstreet: "70";
+	opennwb-maxspeed-backward-motorway: "70";
+	opennwb-maxspeed-backward-urbanmotorway: "70";
+	opennwb-maxspeed-backward-motorroad: "70";
+	opennwb-maxspeed-backward-urbanmotorroad: "70";
+	opennwb-maxspeed-backward-default: "70";
+	opennwb-maxspeed-backward-urban: "70";
+	opennwb-maxspeed-backward-cyclestreet: "70";
+	opennwb-maxspeed-backward-urbancyclestreet: "70";
+	opennwb-maxspeed-backward-livingstreet: "70";
+	opennwb-maxspeed-backward-urbanlivingstreet: "70";
+	opennwb-urban-right: true;
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="PF:rural"] {
+	opennwb-maxspeed-forward-motorway: "∞";
+	opennwb-maxspeed-forward-urbanmotorway: "60";
+	opennwb-maxspeed-forward-motorroad: "∞";
+	opennwb-maxspeed-forward-urbanmotorroad: "60";
+	opennwb-maxspeed-forward-default: "∞";
+	opennwb-maxspeed-forward-urban: "60";
+	opennwb-maxspeed-forward-cyclestreet: "∞";
+	opennwb-maxspeed-forward-urbancyclestreet: "60";
+	opennwb-maxspeed-forward-livingstreet: "∞";
+	opennwb-maxspeed-forward-urbanlivingstreet: "60";
+	opennwb-maxspeed-backward-motorway: "∞";
+	opennwb-maxspeed-backward-urbanmotorway: "60";
+	opennwb-maxspeed-backward-motorroad: "∞";
+	opennwb-maxspeed-backward-urbanmotorroad: "60";
+	opennwb-maxspeed-backward-default: "∞";
+	opennwb-maxspeed-backward-urban: "60";
+	opennwb-maxspeed-backward-cyclestreet: "∞";
+	opennwb-maxspeed-backward-urbancyclestreet: "60";
+	opennwb-maxspeed-backward-livingstreet: "∞";
+	opennwb-maxspeed-backward-urbanlivingstreet: "60";
+	opennwb-urban-right: false;
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="PF:urban"] {
+	opennwb-maxspeed-forward-motorway: "∞";
+	opennwb-maxspeed-forward-urbanmotorway: "60";
+	opennwb-maxspeed-forward-motorroad: "∞";
+	opennwb-maxspeed-forward-urbanmotorroad: "60";
+	opennwb-maxspeed-forward-default: "∞";
+	opennwb-maxspeed-forward-urban: "60";
+	opennwb-maxspeed-forward-cyclestreet: "∞";
+	opennwb-maxspeed-forward-urbancyclestreet: "60";
+	opennwb-maxspeed-forward-livingstreet: "∞";
+	opennwb-maxspeed-forward-urbanlivingstreet: "60";
+	opennwb-maxspeed-backward-motorway: "∞";
+	opennwb-maxspeed-backward-urbanmotorway: "60";
+	opennwb-maxspeed-backward-motorroad: "∞";
+	opennwb-maxspeed-backward-urbanmotorroad: "60";
+	opennwb-maxspeed-backward-default: "∞";
+	opennwb-maxspeed-backward-urban: "60";
+	opennwb-maxspeed-backward-cyclestreet: "∞";
+	opennwb-maxspeed-backward-urbancyclestreet: "60";
+	opennwb-maxspeed-backward-livingstreet: "∞";
+	opennwb-maxspeed-backward-urbanlivingstreet: "60";
+	opennwb-urban-right: true;
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="NC:rural"] {
+	opennwb-maxspeed-forward-motorway: "110";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "110";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "110";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "110";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-maxspeed-backward-motorway: "110";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "110";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "110";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "110";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-right: false;
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic"="NC:urban"] {
+	opennwb-maxspeed-forward-motorway: "110";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "110";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "110";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "110";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-maxspeed-backward-motorway: "110";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "110";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "110";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "110";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-right: true;
+	opennwb-urban-left: true;
+}
 way[is_prop_set("opennwb-info")]["zone:traffic"="DE:motorway"] {
 	opennwb-maxspeed-forward-motorway: "∞";
 	opennwb-maxspeed-forward-urbanmotorway: "∞";
@@ -33191,6 +33441,266 @@ way[is_prop_set("opennwb-info")]["zone:traffic:left"="FR:urban"] {
 	opennwb-maxspeed-backward-default: "80";
 	opennwb-maxspeed-backward-urban: "50";
 	opennwb-maxspeed-backward-cyclestreet: "80";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="BL:rural"] {
+	opennwb-maxspeed-forward-motorway: "50";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "50";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "50";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "50";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-urban-right: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="BL:rural"] {
+	opennwb-maxspeed-backward-motorway: "50";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "50";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "50";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "50";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="BL:urban"] {
+	opennwb-maxspeed-forward-motorway: "50";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "50";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "50";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "50";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-urban-right: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="BL:urban"] {
+	opennwb-maxspeed-backward-motorway: "50";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "50";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "50";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "50";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="MF:rural"] {
+	opennwb-maxspeed-forward-motorway: "130";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "80";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "80";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "80";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-urban-right: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="MF:rural"] {
+	opennwb-maxspeed-backward-motorway: "130";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "80";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "80";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "80";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="MF:urban"] {
+	opennwb-maxspeed-forward-motorway: "130";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "80";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "80";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "80";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-urban-right: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="MF:urban"] {
+	opennwb-maxspeed-backward-motorway: "130";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "80";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "80";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "80";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="WF:rural"] {
+	opennwb-maxspeed-forward-motorway: "70";
+	opennwb-maxspeed-forward-urbanmotorway: "70";
+	opennwb-maxspeed-forward-motorroad: "70";
+	opennwb-maxspeed-forward-urbanmotorroad: "70";
+	opennwb-maxspeed-forward-default: "70";
+	opennwb-maxspeed-forward-urban: "70";
+	opennwb-maxspeed-forward-cyclestreet: "70";
+	opennwb-maxspeed-forward-urbancyclestreet: "70";
+	opennwb-maxspeed-forward-livingstreet: "70";
+	opennwb-maxspeed-forward-urbanlivingstreet: "70";
+	opennwb-urban-right: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="WF:rural"] {
+	opennwb-maxspeed-backward-motorway: "70";
+	opennwb-maxspeed-backward-urbanmotorway: "70";
+	opennwb-maxspeed-backward-motorroad: "70";
+	opennwb-maxspeed-backward-urbanmotorroad: "70";
+	opennwb-maxspeed-backward-default: "70";
+	opennwb-maxspeed-backward-urban: "70";
+	opennwb-maxspeed-backward-cyclestreet: "70";
+	opennwb-maxspeed-backward-urbancyclestreet: "70";
+	opennwb-maxspeed-backward-livingstreet: "70";
+	opennwb-maxspeed-backward-urbanlivingstreet: "70";
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="WF:urban"] {
+	opennwb-maxspeed-forward-motorway: "70";
+	opennwb-maxspeed-forward-urbanmotorway: "70";
+	opennwb-maxspeed-forward-motorroad: "70";
+	opennwb-maxspeed-forward-urbanmotorroad: "70";
+	opennwb-maxspeed-forward-default: "70";
+	opennwb-maxspeed-forward-urban: "70";
+	opennwb-maxspeed-forward-cyclestreet: "70";
+	opennwb-maxspeed-forward-urbancyclestreet: "70";
+	opennwb-maxspeed-forward-livingstreet: "70";
+	opennwb-maxspeed-forward-urbanlivingstreet: "70";
+	opennwb-urban-right: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="WF:urban"] {
+	opennwb-maxspeed-backward-motorway: "70";
+	opennwb-maxspeed-backward-urbanmotorway: "70";
+	opennwb-maxspeed-backward-motorroad: "70";
+	opennwb-maxspeed-backward-urbanmotorroad: "70";
+	opennwb-maxspeed-backward-default: "70";
+	opennwb-maxspeed-backward-urban: "70";
+	opennwb-maxspeed-backward-cyclestreet: "70";
+	opennwb-maxspeed-backward-urbancyclestreet: "70";
+	opennwb-maxspeed-backward-livingstreet: "70";
+	opennwb-maxspeed-backward-urbanlivingstreet: "70";
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="PF:rural"] {
+	opennwb-maxspeed-forward-motorway: "∞";
+	opennwb-maxspeed-forward-urbanmotorway: "60";
+	opennwb-maxspeed-forward-motorroad: "∞";
+	opennwb-maxspeed-forward-urbanmotorroad: "60";
+	opennwb-maxspeed-forward-default: "∞";
+	opennwb-maxspeed-forward-urban: "60";
+	opennwb-maxspeed-forward-cyclestreet: "∞";
+	opennwb-maxspeed-forward-urbancyclestreet: "60";
+	opennwb-maxspeed-forward-livingstreet: "∞";
+	opennwb-maxspeed-forward-urbanlivingstreet: "60";
+	opennwb-urban-right: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="PF:rural"] {
+	opennwb-maxspeed-backward-motorway: "∞";
+	opennwb-maxspeed-backward-urbanmotorway: "60";
+	opennwb-maxspeed-backward-motorroad: "∞";
+	opennwb-maxspeed-backward-urbanmotorroad: "60";
+	opennwb-maxspeed-backward-default: "∞";
+	opennwb-maxspeed-backward-urban: "60";
+	opennwb-maxspeed-backward-cyclestreet: "∞";
+	opennwb-maxspeed-backward-urbancyclestreet: "60";
+	opennwb-maxspeed-backward-livingstreet: "∞";
+	opennwb-maxspeed-backward-urbanlivingstreet: "60";
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="PF:urban"] {
+	opennwb-maxspeed-forward-motorway: "∞";
+	opennwb-maxspeed-forward-urbanmotorway: "60";
+	opennwb-maxspeed-forward-motorroad: "∞";
+	opennwb-maxspeed-forward-urbanmotorroad: "60";
+	opennwb-maxspeed-forward-default: "∞";
+	opennwb-maxspeed-forward-urban: "60";
+	opennwb-maxspeed-forward-cyclestreet: "∞";
+	opennwb-maxspeed-forward-urbancyclestreet: "60";
+	opennwb-maxspeed-forward-livingstreet: "∞";
+	opennwb-maxspeed-forward-urbanlivingstreet: "60";
+	opennwb-urban-right: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="PF:urban"] {
+	opennwb-maxspeed-backward-motorway: "∞";
+	opennwb-maxspeed-backward-urbanmotorway: "60";
+	opennwb-maxspeed-backward-motorroad: "∞";
+	opennwb-maxspeed-backward-urbanmotorroad: "60";
+	opennwb-maxspeed-backward-default: "∞";
+	opennwb-maxspeed-backward-urban: "60";
+	opennwb-maxspeed-backward-cyclestreet: "∞";
+	opennwb-maxspeed-backward-urbancyclestreet: "60";
+	opennwb-maxspeed-backward-livingstreet: "∞";
+	opennwb-maxspeed-backward-urbanlivingstreet: "60";
+	opennwb-urban-left: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="NC:rural"] {
+	opennwb-maxspeed-forward-motorway: "110";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "110";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "110";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "110";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-urban-right: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="NC:rural"] {
+	opennwb-maxspeed-backward-motorway: "110";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "110";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "110";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "110";
+	opennwb-maxspeed-backward-urbancyclestreet: "50";
+	opennwb-maxspeed-backward-livingstreet: "20";
+	opennwb-maxspeed-backward-urbanlivingstreet: "20";
+	opennwb-urban-left: false;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:right"="NC:urban"] {
+	opennwb-maxspeed-forward-motorway: "110";
+	opennwb-maxspeed-forward-urbanmotorway: "50";
+	opennwb-maxspeed-forward-motorroad: "110";
+	opennwb-maxspeed-forward-urbanmotorroad: "50";
+	opennwb-maxspeed-forward-default: "110";
+	opennwb-maxspeed-forward-urban: "50";
+	opennwb-maxspeed-forward-cyclestreet: "110";
+	opennwb-maxspeed-forward-urbancyclestreet: "50";
+	opennwb-maxspeed-forward-livingstreet: "20";
+	opennwb-maxspeed-forward-urbanlivingstreet: "20";
+	opennwb-urban-right: true;
+}
+way[is_prop_set("opennwb-info")]["zone:traffic:left"="NC:urban"] {
+	opennwb-maxspeed-backward-motorway: "110";
+	opennwb-maxspeed-backward-urbanmotorway: "50";
+	opennwb-maxspeed-backward-motorroad: "110";
+	opennwb-maxspeed-backward-urbanmotorroad: "50";
+	opennwb-maxspeed-backward-default: "110";
+	opennwb-maxspeed-backward-urban: "50";
+	opennwb-maxspeed-backward-cyclestreet: "110";
 	opennwb-maxspeed-backward-urbancyclestreet: "50";
 	opennwb-maxspeed-backward-livingstreet: "20";
 	opennwb-maxspeed-backward-urbanlivingstreet: "20";
@@ -36430,22 +36940,22 @@ relation["type"="boundary"]["ref:provinciecode"="28"] way[!is_prop_set("opennwb-
 }
 relation["type"="boundary"]["wikidata"="Q55"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["wikidata"="Q55"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="NL"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "NL4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "NL5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Nederland");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="AW"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="AW"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="AW"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AW4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AW5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Aruba");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="CW"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="CW"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="CW"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "CW4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "CW5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Curaçao");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="SX"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="SX"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="SX"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "SX4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "SX5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Sint Maarten");
 }
 relation["type"="boundary"]["ref:INS"="41002"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
@@ -39972,7 +40482,7 @@ relation["type"="boundary"]["ref:INS"="04000"] way[!is_prop_set("opennwb-info")]
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="BE"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="BE"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="BE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "BE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "BE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + België");
 }
 relation["type"="boundary"]["ref:lau2"="1001"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
@@ -40577,7 +41087,7 @@ relation["type"="boundary"]["ref:lau2"="1108"] way[!is_prop_set("opennwb-info")]
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="LU"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="LU"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="LU"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "LU4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "LU5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Luxemburg");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="05334002"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
@@ -41241,104 +41751,104 @@ relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="07320000"] way[!i
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Zweibrücken");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="01"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="01"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="01"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="01"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Sleeswijk-Holstein");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="02000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="02000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="02000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="02000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Hamburg");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="03"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="03"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="03"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="03"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Nedersaksen");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="04"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="04"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="04"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="04"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Bremen");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="05"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="05"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="05"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="05"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Noordrijn-Westfalen");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="06"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="06"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="06"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="06"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Hessen");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="07"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="07"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="07"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="07"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Rijnland-Palts");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="08"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="08"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="08"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="08"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Baden-Württemberg");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="09"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="09"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="09"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="09"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Beieren");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="10"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="10"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="10"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="10"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Saarland");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="11000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="11000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="11000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="11000000"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Berlijn");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="12"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="12"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="12"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="12"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Brandenburg");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="13"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="13"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="13"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="13"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Mecklenburg-Voor-Pommeren");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="14"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="14"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="14"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="14"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Saksen");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="15"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="15"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="15"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="15"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Saksen-Anhalt");
 }
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="16"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
-relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="16"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE4"],
+relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="16"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="DE5"],
 relation["type"="boundary"]["de:amtlicher_gemeindeschluessel"="16"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Thüringen");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="DE"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="DE"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DE6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Bondsrepubliek Duitsland");
 }
 relation["type"="boundary"]["ref:INSEE"="59183"] way[!is_prop_set("opennwb-info")][setting("opennwb_operator")][!is_prop_set("opennwb-boundary-territories")],
@@ -41491,149 +42001,209 @@ relation["type"="boundary"]["ISO3166-2"="FR-20R"] way[!is_prop_set("opennwb-info
 	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR3");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Corsica");
 }
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-BL"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"] {
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR4");
+	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Saint-Barthélemy");
+}
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-MF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"] {
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR4");
+	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Sint-Maarten");
+}
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-WF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"] {
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR4");
+	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Wallis en Futuna");
+}
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-PF"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"] {
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR4");
+	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Frans-Polynesië");
+}
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_highway")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_urban")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][!is_prop_set("opennwb-boundary-territories")],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3)="FR4"],
+relation["type"="boundary"]["ISO3166-2"="FR-NC"] way[!is_prop_set("opennwb-info")][setting("opennwb_maxspeed")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"] {
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR4");
+	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Nieuw-Caledonië");
+}
 relation["type"="boundary"]["ISO3166-1:alpha2"="FR"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="FR"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="FR"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR4");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "FR5");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Frankrijk");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="GB"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="GB"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="GB"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "GB5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "GB6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Verenigd Koninkrijk");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="GG"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="GG"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="GG"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "GG5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "GG6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Guernsey");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="JE"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="JE"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="JE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "JE5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "JE6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Jersey");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="ES"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="ES"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="ES"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "ES5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "ES6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Spanje");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="AD"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="AD"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="AD"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AD5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AD6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Andorra");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="MC"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="MC"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="MC"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MC5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MC6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Vorstendom Monaco");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="IT"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="IT"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="IT"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "IT5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "IT6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Italië");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="CH"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="CH"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="CH"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "CH5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "CH6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Zwitserland");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="AT"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="AT"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="AT"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AT5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AT6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Republiek Oostenrijk");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="CZ"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="CZ"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="CZ"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "CZ5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "CZ6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Tsjechische Republiek");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="PL"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="PL"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="PL"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "PL5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "PL6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Republiek Polen");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="SE"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="SE"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="SE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "SE5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "SE6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Zweden");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="DK"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="DK"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DK"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DK5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DK6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Denemarken");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="VE"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="VE"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="VE"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "VE5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "VE6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Venezuela");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="KN"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="KN"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="KN"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "KN5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "KN6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Saint Kitts en Nevis");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="AG"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="AG"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="AG"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AG5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AG6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Antigua en Barbuda");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="AI"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="AI"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="AI"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AI5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "AI6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Anguilla");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="DO"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="DO"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DO"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DO5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DO6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Dominicaanse Republiek");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="US"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="US"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="US"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "US5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "US6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Verenigde Staten van Amerika");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="MS"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="MS"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="MS"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MS5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MS6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Montserrat");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="DM"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="DM"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="DM"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DM5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "DM6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Dominica");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="LC"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="LC"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="LC"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "LC5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "LC6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Saint Lucia");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="BB"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="BB"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="BB"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "BB5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "BB6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Barbados");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="SR"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="SR"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="SR"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "SR5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "SR6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Suriname");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="BR"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="BR"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="BR"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "BR5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "BR6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Brazilië");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="MU"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="MU"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="MU"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MU5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MU6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Mauritius");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="MG"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="MG"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="MG"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MG5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "MG6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Madagascar");
 }
 relation["type"="boundary"]["ISO3166-1:alpha2"="KM"] way[!is_prop_set("opennwb-info")][!is_prop_set("opennwb-boundary-territories")],
 relation["type"="boundary"]["ISO3166-1:alpha2"="KM"] way[!is_prop_set("opennwb-info")][substring(prop("opennwb-boundary-territories"), length(prop("opennwb-boundary-territories")) - 3, length(prop("opennwb-boundary-territories")) - 1)!="KM"] {
-	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "KM5");
+	opennwb-boundary-territories: concat(prop("opennwb-boundary-territories"), "KM6");
 	opennwb-boundary-text: concat(prop("opennwb-boundary-text"), " + + + Comoren");
 }
 relation["type"="boundary"]["wikidata"="Q1500976"] way[!is_prop_set("opennwb-info")][is_prop_set("opennwb-boundary-territories")][length(prop("opennwb-boundary-territories"))!=6] {
